@@ -98,3 +98,20 @@ dd { margin:5px 0 0; font-size:14px; color:var(--muted); }
  .hero-contact { column-gap:12px; }
  .home-footer { margin-top:54px; }
 }
+.writings-main { padding:66px 0 76px; min-height:50vh; }
+.essay-main { padding:66px 0 88px; }
+.essay { max-width:640px; }
+.essay-header { margin-bottom:44px; }
+.essay-header .eyebrow { margin-bottom:24px; }
+.essay-header h1 { margin-bottom:12px; }
+.essay-dedication { color:var(--muted); }
+.essay>p,.essay-points { font-size:18px; line-height:1.75; margin-bottom:24px; }
+.essay-points { list-style:none; padding:0 0 0 20px; border-left:2px solid var(--line); }
+.essay-points li+li { margin-top:12px; }
+.essay-score { color:var(--accent); font-weight:550; }
+.essay-aside { font-style:italic; color:var(--accent); }
+@media (max-width:540px) {
+ .writings-main,.essay-main { padding:40px 0 56px; }
+ .essay>p,.essay-points { font-size:17px; }
+ .site-header nav { gap:16px; }
+}
